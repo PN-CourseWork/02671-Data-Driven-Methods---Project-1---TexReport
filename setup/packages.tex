@@ -1,0 +1,90 @@
+% ============================================================================
+% PACKAGE IMPORTS
+% ============================================================================
+
+% ----------------------------------------------------------------------------
+% ENCODING AND FONTS
+% ----------------------------------------------------------------------------
+% Note: inputenc not needed for LuaLaTeX (native UTF-8 support)
+\usepackage{fontspec}
+
+% ----------------------------------------------------------------------------
+% MATHEMATICS
+% ----------------------------------------------------------------------------
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{bm}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathmorphing, arrows.meta}
+
+
+% ----------------------------------------------------------------------------
+% BIBLIOGRAPHY
+% ----------------------------------------------------------------------------
+\usepackage[backend=biber,style=numeric]{biblatex}
+\usepackage{csquotes}
+\addbibresource{references.bib}
+
+% ----------------------------------------------------------------------------
+% DOCUMENT STRUCTURE
+% ----------------------------------------------------------------------------
+\usepackage{subfiles}
+\usepackage{chngcntr}
+\usepackage{multicol}
+
+% ----------------------------------------------------------------------------
+% GRAPHICS AND FIGURES
+% ----------------------------------------------------------------------------
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage{wrapfig}
+\usepackage{svg}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{tkz-euclide}
+\pgfplotsset{compat=newest}
+
+% ----------------------------------------------------------------------------
+% TABLES AND LISTS
+% ----------------------------------------------------------------------------
+\usepackage{booktabs}
+\usepackage{enumitem}
+\setlist[enumerate]{leftmargin=3ex, topsep=0pt, itemsep=0.5ex, parsep=0pt}
+\usepackage{calc}
+
+% ----------------------------------------------------------------------------
+% ALGORITHMS
+% ----------------------------------------------------------------------------
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+% ----------------------------------------------------------------------------
+% LINKS AND REFERENCES
+% ----------------------------------------------------------------------------
+\usepackage[linkcolor=black,pdfborder={0 0 0}]{hyperref}
+
+% ----------------------------------------------------------------------------
+% PDF PAGES
+% ----------------------------------------------------------------------------
+\usepackage{pdfpages}
+
+% ----------------------------------------------------------------------------
+% TYPOGRAPHY
+% ----------------------------------------------------------------------------
+\usepackage{textcomp}
+\usepackage[all]{nowidow}
+\usepackage{microtype} % expansion not supported in XeLaTeX/LuaLaTeX
+
+% ----------------------------------------------------------------------------
+% UNITS AND NUMBERS
+% ----------------------------------------------------------------------------
+\usepackage{siunitx}
+\sisetup{
+  separate-uncertainty=true
+}
+
+% ----------------------------------------------------------------------------
+% HEADERS AND FOOTERS
+% ----------------------------------------------------------------------------
+\usepackage{fancyhdr}

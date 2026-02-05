@@ -1,0 +1,128 @@
+% ============================================================================
+% CONFIGURATION FILE
+% ============================================================================
+% This file contains all user-customizable settings for the report template.
+% Edit the values below to customize your document.
+
+% ----------------------------------------------------------------------------
+% DOCUMENT INFORMATION
+% ----------------------------------------------------------------------------
+
+\newcommand{\reportTitle}{02671 Data-Driven Methods for Computational Science and Engineering}
+\newcommand{\reportSubtitle}{Project 1}
+
+% Authors - Add or remove as needed
+\newcommand{\authorOne}{Philip Korsager Nickel}
+\newcommand{\authorOneID}{s214960}
+
+\newcommand{\authorTwo}{Aske Funch Schrøder Nielsen}
+\newcommand{\authorTwoID}{s224409}
+
+\newcommand{\authorThree}{}
+\newcommand{\authorThreeID}{}
+
+% Institution information
+\newcommand{\institutionName}{Technical University of Denmark}
+\newcommand{\departmentName}{}
+
+% Footer information
+\newcommand{\footerLeft}{\reportSubtitle}
+\newcommand{\footerRight}{\reportTitle}
+
+% Report date
+\newcommand{\reportDate}{\today}
+
+% Optional: Supervisor/Instructor
+\newcommand{\supervisor}{}
+
+% Optional: Additional note on title page
+\newcommand{\titleNote}{}
+
+% ----------------------------------------------------------------------------
+% HYPERREF METADATA
+% ----------------------------------------------------------------------------
+
+\hypersetup{
+    pdfsubject = {\reportSubtitle},
+    pdftitle = {\reportTitle},
+    pdfauthor = {\authorOne, \authorTwo, \authorThree}
+}
+
+% ----------------------------------------------------------------------------
+% AUTOREF CONFIGURATION
+% ----------------------------------------------------------------------------
+% Configure autoref to display proper names when referencing
+
+\renewcommand{\equationautorefname}{Equation}
+\renewcommand{\figureautorefname}{Figure}
+\renewcommand{\tableautorefname}{Table}
+\renewcommand{\sectionautorefname}{Section}
+\renewcommand{\subsectionautorefname}{Section}
+\renewcommand{\subsubsectionautorefname}{Section}
+% For algorithm captions with autoref
+\providecommand{\algorithmautorefname}{Algorithm}
+\providecommand{\algorithmautorefname}{Algorithm}
+
+% For appendices
+\renewcommand{\appendixautorefname}{Appendix}
+
+% For chapters (since you're removing chapter numbers, this may not be used much)
+\renewcommand{\chapterautorefname}{Chapter}
+
+% ----------------------------------------------------------------------------
+% CUSTOM MATH COMMANDS
+% ----------------------------------------------------------------------------
+% Add your custom mathematical notation commands here
+
+% Vector notation (bold)
+\renewcommand{\v}[1]{\mathbf{#1}}
+
+% Vector space notation (calligraphic)
+\newcommand{\vs}[1]{\mathcal{#1}}
+
+% Matrix notation (underlined bold)
+\newcommand{\m}[1]{\underline{\mathbf{#1}}}
+
+% Inner product
+\newcommand{\ip}[2]{\langle #1,#2 \rangle}
+
+% Norm
+\newcommand{\norm}[1]{\| #1 \|}
+
+% ----------------------------------------------------------------------------
+% CUSTOM COMMANDS
+% ----------------------------------------------------------------------------
+% Add any other custom commands here
+
+% Example: Commonly used terms or abbreviations
+% \newcommand{\eg}{e.g.\@\xspace}
+% \newcommand{\ie}{i.e.\@\xspace}
+% \newcommand{\etc}{etc.\@\xspace}
+
+% ----------------------------------------------------------------------------
+% CITATION STYLE CONFIGURATION
+% ----------------------------------------------------------------------------
+% Configure autocite to show author-year in text + footnote with full details
+
+% Custom cite command: shows (Author year) in text + full citation in footnote
+\newcommand{\citedetail}[1]{%
+  \parencite{#1}\footnote{\fullcite{#1}}%
+}
+
+% Make autocite behave like citedetail
+\let\autocite\citedetail
+
+% ----------------------------------------------------------------------------
+% DOCUMENT-SPECIFIC SETTINGS
+% ----------------------------------------------------------------------------
+
+% Equation numbering per section (chapter.section.equation format)
+\makeatletter
+\@ifclassloaded{report}{
+  \numberwithin{equation}{section}
+}{}
+\makeatother
+
+% You can override other settings here if needed
+% For example, to change line spacing:
+% \linespread{1.5}
